@@ -1,0 +1,13 @@
+{
+  "token": "PUT_TOKEN_IN_HOST",
+
+  "guild_id": 1349102611277676545,
+
+  "support_role_id": 1349125953598525532,
+  "ticket_category_id": 1349149499087650887,
+
+  "exposed_channel_id": 1349102611277676546,
+  "exposed_channel_name": "📷┃media",
+
+  "auto_ban_on_blacklist": true
+}
